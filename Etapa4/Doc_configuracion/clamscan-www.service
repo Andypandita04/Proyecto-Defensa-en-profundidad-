@@ -1,0 +1,6 @@
+[Unit]
+Description=Escaneo ClamAV de /var/www
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/clamdscan --fdpass -i --move=/var/quarantine --log=/var/log/clamav/escaneo-www.log /var/www
