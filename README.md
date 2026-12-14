@@ -15,11 +15,11 @@ El proyecto completo se compone de **5 etapas**. En esta entrega se implementaro
 
 | # | Etapa | Contenido solicitado | Estado |
 |---|---|---|---|
-| 1 | Controles administrativos (ISOs) | Esquema de controles según estándares ISO y análisis de riesgos (spam y phishing, virus por adjuntos, contraseñas débiles) | No implementada |
+| 1 | Controles administrativos (ISOs) | Esquema de controles según estándares ISO y análisis de riesgos (spam y phishing, virus por adjuntos, contraseñas débiles) | ✅ Implementada  |
 | 2 | Perímetro físico / lógico | Firewall perimetral: 20 segmentos LAN, DMZ y DMZ restringida, VPN, NAT, logs de la DMZ, contención de amenazas | No implementada |
 | 3 | Red interna LAN | VLAN, control de aplicación, QoS, detección y monitoreo de tráfico | No implementada |
 | 4 | Equipos locales | Firewall local (iptables/ufw), antivirus, Fail2ban y otras herramientas de seguridad | ✅ Implementada |
-| 5 | Aplicación y datos | Procesos Bash para detectar, identificar y contener amenazas contra los sistemas de información, almacenamiento y tránsito (basado en OWASP) | ✅ Implementada |
+| 5 | Aplicación y datos | Procesos Bash para detectar, identificar y contener amenazas contra los sistemas de información, almacenamiento y tránsito (basado en OWASP) | No implementada|
  
 ## Topología y zonas
 
