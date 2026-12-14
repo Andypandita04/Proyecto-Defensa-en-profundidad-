@@ -1,0 +1,2 @@
+default via 192.168.21.254 dev veth-dmz 
+192.168.21.0/24 dev veth-dmz proto kernel scope link src 192.168.21.1 

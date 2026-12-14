@@ -1,0 +1,59 @@
+Sun Dec 13 12:51:22 2026 -> +++ Started at Sun Dec 13 12:51:22 2026
+Sun Dec 13 12:51:22 2026 -> Received 1 file descriptor(s) from systemd.
+Sun Dec 13 12:51:22 2026 -> clamd daemon 1.4.7 (OS: Linux, ARCH: x86_64, CPU: x86_64)
+Sun Dec 13 12:51:22 2026 -> Log file size limited to 9223372036854775807 bytes.
+Sun Dec 13 12:51:22 2026 -> Reading databases from /var/lib/clamav
+Sun Dec 13 12:51:22 2026 -> Not loading PUA signatures.
+Sun Dec 13 12:51:22 2026 -> Bytecode: Security mode set to "TrustSigned".
+Sun Dec 13 12:51:41 2026 -> Loaded 3628212 signatures.
+Sun Dec 13 12:51:45 2026 -> TCP: No tcp AF_INET/AF_INET6 SOCK_STREAM socket received from systemd.
+Sun Dec 13 12:51:45 2026 -> LOCAL: Received AF_UNIX SOCK_STREAM socket from systemd.
+Sun Dec 13 12:51:45 2026 -> Limits: Global time limit set to 120000 milliseconds.
+Sun Dec 13 12:51:45 2026 -> Limits: Global size limit set to 104857600 bytes.
+Sun Dec 13 12:51:45 2026 -> Limits: File size limit set to 26214400 bytes.
+Sun Dec 13 12:51:45 2026 -> Limits: Recursion level limit set to 16.
+Sun Dec 13 12:51:45 2026 -> Limits: Files limit set to 10000.
+Sun Dec 13 12:51:45 2026 -> Limits: MaxEmbeddedPE limit set to 10485760 bytes.
+Sun Dec 13 12:51:45 2026 -> Limits: MaxHTMLNormalize limit set to 10485760 bytes.
+Sun Dec 13 12:51:45 2026 -> Limits: MaxHTMLNoTags limit set to 2097152 bytes.
+Sun Dec 13 12:51:45 2026 -> Limits: MaxScriptNormalize limit set to 5242880 bytes.
+Sun Dec 13 12:51:45 2026 -> Limits: MaxZipTypeRcg limit set to 1048576 bytes.
+Sun Dec 13 12:51:45 2026 -> Limits: MaxPartitions limit set to 50.
+Sun Dec 13 12:51:45 2026 -> Limits: MaxIconsPE limit set to 100.
+Sun Dec 13 12:51:45 2026 -> Limits: MaxRecHWP3 limit set to 16.
+Sun Dec 13 12:51:45 2026 -> Limits: PCREMatchLimit limit set to 10000.
+Sun Dec 13 12:51:45 2026 -> Limits: PCRERecMatchLimit limit set to 5000.
+Sun Dec 13 12:51:45 2026 -> Limits: PCREMaxFileSize limit set to 26214400.
+Sun Dec 13 12:51:45 2026 -> Archive support enabled.
+Sun Dec 13 12:51:45 2026 -> Image (graphics) scanning support enabled.
+Sun Dec 13 12:51:45 2026 -> Detection using image fuzzy hash enabled.
+Sun Dec 13 12:51:45 2026 -> AlertExceedsMax heuristic detection disabled.
+Sun Dec 13 12:51:45 2026 -> Heuristic alerts enabled.
+Sun Dec 13 12:51:45 2026 -> Portable Executable support enabled.
+Sun Dec 13 12:51:45 2026 -> ELF support enabled.
+Sun Dec 13 12:51:45 2026 -> Mail files support enabled.
+Sun Dec 13 12:51:45 2026 -> OLE2 support enabled.
+Sun Dec 13 12:51:45 2026 -> PDF support enabled.
+Sun Dec 13 12:51:45 2026 -> SWF support enabled.
+Sun Dec 13 12:51:45 2026 -> HTML support enabled.
+Sun Dec 13 12:51:45 2026 -> XMLDOCS support enabled.
+Sun Dec 13 12:51:45 2026 -> HWP3 support enabled.
+Sun Dec 13 12:51:45 2026 -> OneNote support enabled.
+Sun Dec 13 12:51:45 2026 -> Self checking every 3600 seconds.
+Sun Dec 13 13:37:11 2026 -> fd[10]: Not a regular file. ERROR
+Sun Dec 13 13:37:11 2026 -> fd[10]: Not a regular file. ERROR
+Sun Dec 13 13:37:11 2026 -> fd[10]: Not a regular file. ERROR
+Sun Dec 13 13:37:35 2026 -> fd[10]: Not a regular file. ERROR
+Sun Dec 13 13:37:35 2026 -> fd[10]: Not a regular file. ERROR
+Sun Dec 13 13:37:35 2026 -> fd[10]: Not a regular file. ERROR
+Sun Dec 13 14:37:35 2026 -> SelfCheck: Database status OK.
+Sun Dec 13 14:58:24 2026 -> /var/www/html/eicar.txt: Eicar-Signature(69630e4574ec6798239b091cda43dca0:69) FOUND
+Sun Dec 13 15:02:19 2026 -> /var/www/html/eicar.txt: Eicar-Signature(69630e4574ec6798239b091cda43dca0:69) FOUND
+Sun Dec 13 16:02:19 2026 -> SelfCheck: Database status OK.
+Sun Dec 13 17:02:19 2026 -> SelfCheck: Database status OK.
+Sun Dec 13 18:02:19 2026 -> SelfCheck: Database status OK.
+Sun Dec 13 19:02:20 2026 -> SelfCheck: Database status OK.
+Sun Dec 13 20:02:20 2026 -> SelfCheck: Database status OK.
+Sun Dec 13 21:02:20 2026 -> SelfCheck: Database status OK.
+Sun Dec 13 22:02:20 2026 -> SelfCheck: Database status OK.
+Sun Dec 13 23:02:20 2026 -> SelfCheck: Database status OK.

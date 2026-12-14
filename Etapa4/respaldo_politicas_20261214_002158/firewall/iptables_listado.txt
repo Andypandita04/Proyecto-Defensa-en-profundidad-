@@ -1,0 +1,80 @@
+Chain INPUT (policy ACCEPT 12593 packets, 16M bytes)
+num   pkts bytes target     prot opt in     out     source               destination         
+1    42421   47M ufw-before-logging-input  all  --  *      *       0.0.0.0/0            0.0.0.0/0           
+2    42421   47M ufw-before-input  all  --  *      *       0.0.0.0/0            0.0.0.0/0           
+3    42417   47M ufw-after-input  all  --  *      *       0.0.0.0/0            0.0.0.0/0           
+4    42417   47M ufw-after-logging-input  all  --  *      *       0.0.0.0/0            0.0.0.0/0           
+5    42417   47M ufw-reject-input  all  --  *      *       0.0.0.0/0            0.0.0.0/0           
+6    42417   47M ufw-track-input  all  --  *      *       0.0.0.0/0            0.0.0.0/0           
+
+Chain FORWARD (policy ACCEPT 60773 packets, 19M bytes)
+num   pkts bytes target     prot opt in     out     source               destination         
+1    60806   19M ufw-before-logging-forward  all  --  *      *       0.0.0.0/0            0.0.0.0/0           
+2    60806   19M ufw-before-forward  all  --  *      *       0.0.0.0/0            0.0.0.0/0           
+3    60806   19M ufw-after-forward  all  --  *      *       0.0.0.0/0            0.0.0.0/0           
+4    60806   19M ufw-after-logging-forward  all  --  *      *       0.0.0.0/0            0.0.0.0/0           
+5    60806   19M ufw-reject-forward  all  --  *      *       0.0.0.0/0            0.0.0.0/0           
+6    60806   19M ufw-track-forward  all  --  *      *       0.0.0.0/0            0.0.0.0/0           
+
+Chain OUTPUT (policy ACCEPT 2992 packets, 404K bytes)
+num   pkts bytes target     prot opt in     out     source               destination         
+1    12621 4266K ufw-before-logging-output  all  --  *      *       0.0.0.0/0            0.0.0.0/0           
+2    12621 4266K ufw-before-output  all  --  *      *       0.0.0.0/0            0.0.0.0/0           
+3    12617 4266K ufw-after-output  all  --  *      *       0.0.0.0/0            0.0.0.0/0           
+4    12617 4266K ufw-after-logging-output  all  --  *      *       0.0.0.0/0            0.0.0.0/0           
+5    12617 4266K ufw-reject-output  all  --  *      *       0.0.0.0/0            0.0.0.0/0           
+6    12617 4266K ufw-track-output  all  --  *      *       0.0.0.0/0            0.0.0.0/0           
+
+Chain ufw-after-forward (1 references)
+num   pkts bytes target     prot opt in     out     source               destination         
+
+Chain ufw-after-input (1 references)
+num   pkts bytes target     prot opt in     out     source               destination         
+
+Chain ufw-after-logging-forward (1 references)
+num   pkts bytes target     prot opt in     out     source               destination         
+
+Chain ufw-after-logging-input (1 references)
+num   pkts bytes target     prot opt in     out     source               destination         
+
+Chain ufw-after-logging-output (1 references)
+num   pkts bytes target     prot opt in     out     source               destination         
+
+Chain ufw-after-output (1 references)
+num   pkts bytes target     prot opt in     out     source               destination         
+
+Chain ufw-before-forward (1 references)
+num   pkts bytes target     prot opt in     out     source               destination         
+
+Chain ufw-before-input (1 references)
+num   pkts bytes target     prot opt in     out     source               destination         
+
+Chain ufw-before-logging-forward (1 references)
+num   pkts bytes target     prot opt in     out     source               destination         
+
+Chain ufw-before-logging-input (1 references)
+num   pkts bytes target     prot opt in     out     source               destination         
+
+Chain ufw-before-logging-output (1 references)
+num   pkts bytes target     prot opt in     out     source               destination         
+
+Chain ufw-before-output (1 references)
+num   pkts bytes target     prot opt in     out     source               destination         
+
+Chain ufw-reject-forward (1 references)
+num   pkts bytes target     prot opt in     out     source               destination         
+
+Chain ufw-reject-input (1 references)
+num   pkts bytes target     prot opt in     out     source               destination         
+
+Chain ufw-reject-output (1 references)
+num   pkts bytes target     prot opt in     out     source               destination         
+
+Chain ufw-track-forward (1 references)
+num   pkts bytes target     prot opt in     out     source               destination         
+
+Chain ufw-track-input (1 references)
+num   pkts bytes target     prot opt in     out     source               destination         
+
+Chain ufw-track-output (1 references)
+num   pkts bytes target     prot opt in     out     source               destination         

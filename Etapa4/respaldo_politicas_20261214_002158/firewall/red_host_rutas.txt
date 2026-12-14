@@ -1,0 +1,5 @@
+default via 10.0.2.2 dev eth0 proto dhcp src 10.0.2.15 metric 100 
+10.0.2.0/24 dev eth0 proto kernel scope link src 10.0.2.15 metric 100 
+192.168.1.0/24 dev br-admin proto kernel scope link src 192.168.1.254 
+192.168.21.0/24 dev br-dmz proto kernel scope link src 192.168.21.254 
+192.168.22.0/24 dev br-dmzres proto kernel scope link src 192.168.22.254 

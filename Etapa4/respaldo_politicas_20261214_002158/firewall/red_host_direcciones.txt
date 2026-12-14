@@ -1,0 +1,5 @@
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+eth0             UP             10.0.2.15/24 fd17:625c:f037:2:f269:6d4a:dd0:ef57/64 fe80::3340:fda8:395a:d53e/64 
+br-admin@if34    UP             192.168.1.254/24 fe80::1c02:ebff:fe4e:5b25/64 
+br-dmz@if36      UP             192.168.21.254/24 fe80::e428:22ff:fe8e:cba/64 
+br-dmzres@if38   UP             192.168.22.254/24 fe80::44b5:7dff:fe73:3aa0/64 

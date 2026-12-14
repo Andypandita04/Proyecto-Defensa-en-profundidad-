@@ -1,0 +1,16 @@
+Respaldo generado por: AndreaFigueroa
+Fecha: Mon Dec 14 12:21:59 AM EST 2026
+Host : kali
+
+ufw                      active
+fail2ban                 inactive
+apache2                  inactive
+clamav-daemon            active
+clamav-freshclam         active
+unattended-upgrades      active
+rsyslog                  active
+ssh                      active
+
+Netid State  Recv-Q Send-Q Local Address:Port Peer Address:PortProcess
+tcp   LISTEN 0      128          0.0.0.0:9898      0.0.0.0:*    users:(("sshd",pid=67424,fd=6))
+tcp   LISTEN 0      128             [::]:9898         [::]:*    users:(("sshd",pid=67424,fd=7))

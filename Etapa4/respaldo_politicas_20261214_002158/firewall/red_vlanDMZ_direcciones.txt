@@ -1,0 +1,2 @@
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+veth-dmz@if35    UP             192.168.21.1/24 fe80::f0c4:c9ff:fe31:b84f/64 

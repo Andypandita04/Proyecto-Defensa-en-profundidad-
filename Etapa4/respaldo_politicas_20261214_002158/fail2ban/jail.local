@@ -1,0 +1,39 @@
+[DEFAULT]
+ignoreip  = 127.0.0.1/8
+bantime   = 10m
+findtime  = 10m
+maxretry  = 3
+banaction = ufw
+
+# SSH: 3 intentos fallidos = baneo de 15 min
+[sshd]
+enabled  = true
+port     = 9898
+backend  = polling
+logpath  = /var/log/auth.log
+#backend  = systemd
+maxretry = 3
+bantime  = 15m
+
+# Peticiones a scripts que no existen (.php, .asp, .cgi...): tipico de escaneos
+[apache-noscript]
+enabled  = true
+port     = 80,443
+logpath  = /var/log/apache2/error.log
+maxretry = 5
+
+# User-Agents de bots y escaneres conocidos, leidos del access.log
+[apache-badbots]
+enabled  = true
+port     = 80,443
+logpath  = /var/log/apache2/access.log
+maxretry = 1
+
+# Reincidentes: quien acumula 3  baneos en 1 dia queda bloqueado para siempre
+[recidive]
+enabled   = true
+logpath   = /var/log/fail2ban.log
+banaction = ufw
+maxretry  = 3
+findtime  = 1d
+bantime   = -1
